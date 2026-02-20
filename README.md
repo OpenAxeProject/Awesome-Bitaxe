@@ -39,7 +39,7 @@ Keep your silicon cool and your setup looking clean with these community-designe
 * 📐 [BitAxe Gamma 601 KiCAD Reproduction](https://www.printables.com/model/1057442-bitaxe-gamma-601) – A faithful 3D printable reproduction of the Gamma 601 housing.
 * 🌪️ [Velocity Stack for a 40mm Fan](https://www.printables.com/model/1196616-velocity-stack-for-a-40mm-fan) – A precision shroud designed to stop warm air recycling. **Claims a 2°C temp drop.**
 * 🔄 [Fan Adapter 40mm to 60mm](https://www.printables.com/model/1534091-fan-adapter-lufteradapter-40mm-60mm) – Step up your cooling by fitting a larger, quieter 60mm fan to the stock heatsink.
-* 💧 [40mm Copper Cooler Adapter](https://www.printables.com/model/1192857-40mm-copper-cooler-adapter-for-bitaxe) – Essential for the "hydro-homies" looking to integrate 40mm copper water blocks.
+* 💧 [40mm Copper Cooler Adapter](https://www.printables.com/model/1192857-40mm-copper-cooler-adapter-for-bitaxe) – Essential for those looking to integrate 40mm copper water blocks.
 * 🧊 [Bitaxe IceTower Adapter](https://www.printables.com/model/1236367-bitaxe-icetower-adapter) – A low-profile mounting solution for the popular IceTower heatsink.
 
 ---
@@ -61,7 +61,7 @@ Don't mine in the dark. Use these tools to track hashrates, temperatures, and ef
 * 📈 [CKStats](https://github.com/mrv777/ckstats) – Provides real-time and historical data visualizations for your CKPool instance.
 * 🖥️ [Public-Pool-UI](https://github.com/benjamin-wilson/public-pool-ui) – The sleek, front-end interface for the Public-Pool project.
 * 🚢 [OpenAxe Orchestrator](https://github.com/OpenAxeProject/OpenAxe-Orchestrator) – A containerized fleet manager designed to handle multiple BitAxe/NerdAxe miners with ease.
-* 🛡️ [OpenAxe](https://github.com/OpenAxeProject/openaxe) – A robust, self-hosted monitoring solution dedicated to the BitAxe ecosystem.
+* 🛡️ [OpenAxe](https://github.com/OpenAxeProject/openaxe) – A self-hosted alternative monitoring solution dedicated to the BitAxe ecosystem.
 
 ---
 
